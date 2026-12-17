@@ -18,6 +18,7 @@
 - [Commit Message Format](#commit-message-format)
 - [Suggested Emojis](#suggested-emojis)
 - [Tools](#tools)
+- [Agent skill](#agent-skill)
 - [Related Ideas](#related-ideas)
 - [Fun Emoji Usages](#fun-emoji-usages)
 - [Contributing](#contributing)
@@ -208,6 +209,21 @@ If these rules and/or using emojis is an [overkill](/../../issues/21) for your p
 
 - [Commit](https://github.com/jakeasmith/commit)(CLI): This is a nifty CLI tool to aid in standardizing commit messages based on this document, thanks to @jakeasmith.
 - [gitMoji](https://gitlab.com/louisgrasset/git-moji)(Firefox & Chrome Extension): Enhance your commits with emojis!, thanks to [@louisgrasset](https://twitter.com/louisgrasset).
+
+
+## Agent skill
+
+`skills/commit-style/SKILL.md` is a machine-readable summary of this guide,
+for AI coding agents: the emoji table, the subject rules and the issue
+footer, in one file. It is published with the rest of this site, so an agent
+can cache it instead of fetching the rendered HTML:
+
+```
+https://orbeet-io.github.io/styleguide-git-commit-message/skills/
+```
+
+This guide stays the source of truth: when the table below changes, the
+skill changes in the same commit.
 
 
 ## Related Ideas
