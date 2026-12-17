@@ -1,0 +1,3 @@
+[tools]
+bundler = "latest"
+ruby = "3.3"
